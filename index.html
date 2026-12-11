@@ -9,7 +9,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asjad Khan | IT Support Portfolio</title>
-<meta name="description" content="Asjad Khan - IT Support Specialist portfolio: Active Directory, PowerShell automation, help desk, networking and endpoint management projects.">
+<meta name="description" content="Asjad Khan - IT Support Specialist portfolio: Active Directory, PowerShell automation, AWS cloud security, help desk and endpoint management projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -101,7 +101,7 @@
   .card .links .disabled { color: var(--muted); font-weight: 500; }
 
   /* Skills */
-  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
   .skill-group h3 { margin: 0 0 10px; font-size: 16px; }
   .skill-group ul { margin: 0; padding-left: 18px; color: var(--muted); }
@@ -145,7 +145,7 @@
     <div>
       <p class="eyebrow">IT Support Specialist</p>
       <h1>I keep people and their devices working.</h1>
-      <p class="lede">I support a frontline team of close to 100 people and their devices every day. These projects show the IT side of that work: Active Directory, PowerShell automation, help desk operations, networking and endpoint management.</p>
+      <p class="lede">I support a frontline team of close to 100 people and their devices every day. These projects show the IT side of that work: Active Directory, PowerShell automation, cloud security on AWS, help desk operations and endpoint management.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">See projects</a>
         <a class="btn" href="https://github.com/khan-asjad">GitHub</a>
@@ -194,6 +194,26 @@
           <span class="tag">PowerShell</span><span class="tag">Active Directory</span><span class="tag">NTFS permissions</span><span class="tag">User lifecycle</span><span class="tag">Audit logging</span>
         </div>
         <div class="links"><a href="https://github.com/khan-asjad/it-support-toolkit">View code &rarr;</a></div>
+      </article>
+
+      <article class="card feature">
+        <div class="card-top">
+          <h3>Secure WordPress on AWS</h3>
+          <span class="status done">Complete</span>
+        </div>
+        <p>A WordPress site on an EC2 instance in a custom VPC, hardened with 10 layered security controls and documented in a full Cloud Security Deployment Guide (Cloud Security Fundamentals, Eastern Michigan University).</p>
+        <div class="label">What it does</div>
+        <ul>
+          <li>No SSH port open: administration only through AWS Systems Manager Session Manager, with every session logged in CloudTrail</li>
+          <li>Least-privilege IAM role, MFA, encrypted EBS, IMDSv2, and TLS with an HTTP&rarr;HTTPS redirect</li>
+          <li>WordPress and database hardening, verified with 403 tests and a database that only listens on localhost</li>
+          <li>CloudTrail &rarr; EventBridge &rarr; SNS email alert on any firewall change, tested end to end</li>
+          <li>Diagnosed and fixed a real outage: the Linux out-of-memory killer had stopped the database</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">AWS</span><span class="tag">VPC &amp; security groups</span><span class="tag">IAM</span><span class="tag">Systems Manager</span><span class="tag">CloudTrail</span><span class="tag">Linux</span><span class="tag">Incident response</span>
+        </div>
+        <div class="links"><a href="https://github.com/khan-asjad/aws-secure-wordpress">View project &rarr;</a></div>
       </article>
 
       <article class="card">
@@ -267,6 +287,15 @@
           <li>Jira ticket workflows</li>
           <li>Help desk / ITSM</li>
           <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Cloud &amp; Security</h3>
+        <ul>
+          <li>AWS: IAM, VPC, EC2, Systems Manager</li>
+          <li>CloudTrail logging &amp; alerting</li>
+          <li>Linux server hardening</li>
+          <li>Entra ID identity &amp; MFA</li>
         </ul>
       </div>
       <div class="skill-group">
